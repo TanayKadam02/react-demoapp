@@ -1,0 +1,41 @@
+[
+    {
+        "title":"DHURANDHAR",
+        "poster":"m1.png",
+        "language":"Hindi",
+        "certificate":"A/16",
+        "price":300
+    },
+
+    {
+        "title":"LAALO",
+        "poster":"m2.png",
+        "language":"Hindi",
+        "certificate":"A/13",
+        "price":300
+    },
+
+    {
+        "title":"JAI KANHAIYA LALL KI",
+        "poster":"m3.png",
+        "language":"Hindi",
+        "certificate":"A/7",
+        "price":300
+    },
+
+    {
+        "title":"RAJASAAB",
+        "poster":"m4.png",
+        "language":"Hindi,Telugu",
+        "certificate":"A/16",
+        "price":300
+    },
+
+    {
+        "title":"SONG SUNG BLUE",
+        "poster":"m5.png",
+        "language":"English",
+        "certificate":"A/16",
+        "price":300
+    }
+]
